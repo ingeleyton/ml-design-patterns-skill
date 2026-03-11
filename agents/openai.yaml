@@ -1,0 +1,4 @@
+interface:
+  display_name: "Patrones de Diseno de ML"
+  short_description: "Patrones de ML para arquitectura y MLOps"
+  default_prompt: "Usa $ml-design-patterns para elegir y aplicar el patron de diseno de ML adecuado para este problema."
